@@ -1,0 +1,18 @@
+{
+	"schemaVersion": 1,
+	"updatedAt": "2026-12-29T13:43:00Z",
+	"servers": [
+		{
+			"id": "tuffclient-upland",
+			"name": "Official TuffClient API powered by Uplandustries",
+			"official": true,
+			"active": true,
+			"priority": 1,
+			"version": 1,
+			"urls": [
+				"https://api.tuffclient.com",
+				"https://tuffapi.uplandustries.com"
+			]
+		}
+	]
+}
